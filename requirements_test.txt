@@ -1,7 +1,7 @@
 # Dependencies for test/test_subprocess_runner.py in the smoke workflow.
 # Pinned including transitive dependencies; install with --only-binary :all:.
 iniconfig==2.3.1
-ml_dtypes==0.6.0
+ml_dtypes==0.7.0
 numpy==2.5.3
 onnx==1.23.2
 packaging==26.3
