@@ -1,5 +1,5 @@
 {
-    "date": "12/01/2026 01:13:46",
+    "date": "12/02/2026 01:09:11",
     "failed": [
         "OnnxBackendNodeModelTest::test_attention_23_boolmask_fullymasked_row_nan_robustness_expanded_cpu",
         "OnnxBackendNodeModelTest::test_attention_23_fullymasked_qk_matmul_output_mode3_zero_expanded_cpu",
@@ -7,7 +7,6 @@
         "OnnxBackendNodeModelTest::test_attention_4d_causal_fp16_expanded_cpu",
         "OnnxBackendNodeModelTest::test_attention_4d_causal_nonpad_negative_offset_structural_empty_expanded_cpu",
         "OnnxBackendNodeModelTest::test_attention_4d_causal_with_past_and_present_cpu",
-        "OnnxBackendNodeModelTest::test_attention_4d_gqa_with_past_and_present_fp16_expanded_cpu",
         "OnnxBackendNodeModelTest::test_attention_bidirectional_window_cpu",
         "OnnxBackendNodeModelTest::test_attention_local_window_cpu",
         "OnnxBackendNodeModelTest::test_attention_local_window_with_past_cpu",
@@ -20,7 +19,6 @@
         "OnnxBackendNodeModelTest::test_bitshift_right_int8_negative_shift_cpu",
         "OnnxBackendNodeModelTest::test_bitshift_right_int8_shift_ge_width_cpu",
         "OnnxBackendNodeModelTest::test_causal_conv_with_state_silu_fp16_expanded_cpu",
-        "OnnxBackendNodeModelTest::test_celu_float16_cpu",
         "OnnxBackendNodeModelTest::test_dft_axis_opset19_cpu",
         "OnnxBackendNodeModelTest::test_dft_opset19_cpu",
         "OnnxBackendNodeModelTest::test_dft_rfft_opset19_cpu",
@@ -186,6 +184,7 @@
         "OnnxBackendNodeModelTest::test_attention_4d_gqa_with_past_and_present_cpu",
         "OnnxBackendNodeModelTest::test_attention_4d_gqa_with_past_and_present_expanded_cpu",
         "OnnxBackendNodeModelTest::test_attention_4d_gqa_with_past_and_present_fp16_cpu",
+        "OnnxBackendNodeModelTest::test_attention_4d_gqa_with_past_and_present_fp16_expanded_cpu",
         "OnnxBackendNodeModelTest::test_attention_4d_scaled_cpu",
         "OnnxBackendNodeModelTest::test_attention_4d_scaled_expanded_cpu",
         "OnnxBackendNodeModelTest::test_attention_4d_softcap_expanded_cpu",
@@ -301,6 +300,7 @@
         "OnnxBackendNodeModelTest::test_ceil_example_cpu",
         "OnnxBackendNodeModelTest::test_celu_cpu",
         "OnnxBackendNodeModelTest::test_celu_expanded_cpu",
+        "OnnxBackendNodeModelTest::test_celu_float16_cpu",
         "OnnxBackendNodeModelTest::test_celu_float16_expanded_cpu",
         "OnnxBackendNodeModelTest::test_clip_cpu",
         "OnnxBackendNodeModelTest::test_clip_default_inbounds_cpu",

@@ -236,5 +236,22 @@
                 "version": "0.23.10"
             }
         ]
+    },
+    {
+        "date": "12/02/2026 01:09:11",
+        "failed": 28,
+        "passed": 1163,
+        "skipped": 842,
+        "total_ops": 205,
+        "versions": [
+            {
+                "name": "onnx",
+                "version": "1.23.2"
+            },
+            {
+                "name": "tract",
+                "version": "0.23.11"
+            }
+        ]
     }
 ]

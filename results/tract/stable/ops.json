@@ -25,9 +25,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Add",
-        "passed_tests": 177,
+        "passed_tests": 178,
         "skipped_tests": 28,
         "total_tests": 210
     },
@@ -41,9 +41,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "And",
-        "passed_tests": 80,
+        "passed_tests": 81,
         "skipped_tests": 16,
         "total_tests": 101
     },
@@ -185,17 +185,17 @@
     },
     {
         "domain": "",
-        "failed_tests": 6,
+        "failed_tests": 5,
         "op_type": "Cast",
-        "passed_tests": 182,
+        "passed_tests": 183,
         "skipped_tests": 157,
         "total_tests": 345
     },
     {
         "domain": "",
-        "failed_tests": 6,
+        "failed_tests": 5,
         "op_type": "CastLike",
-        "passed_tests": 122,
+        "passed_tests": 123,
         "skipped_tests": 99,
         "total_tests": 227
     },
@@ -217,9 +217,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 1,
+        "failed_tests": 0,
         "op_type": "Celu",
-        "passed_tests": 1,
+        "passed_tests": 2,
         "skipped_tests": 1,
         "total_tests": 3
     },
@@ -257,9 +257,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 6,
+        "failed_tests": 5,
         "op_type": "Concat",
-        "passed_tests": 167,
+        "passed_tests": 168,
         "skipped_tests": 40,
         "total_tests": 213
     },
@@ -273,9 +273,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 6,
+        "failed_tests": 5,
         "op_type": "Constant",
-        "passed_tests": 261,
+        "passed_tests": 262,
         "skipped_tests": 84,
         "total_tests": 351
     },
@@ -385,9 +385,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Div",
-        "passed_tests": 202,
+        "passed_tests": 203,
         "skipped_tests": 44,
         "total_tests": 251
     },
@@ -425,9 +425,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Equal",
-        "passed_tests": 103,
+        "passed_tests": 104,
         "skipped_tests": 22,
         "total_tests": 130
     },
@@ -449,9 +449,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Expand",
-        "passed_tests": 83,
+        "passed_tests": 84,
         "skipped_tests": 22,
         "total_tests": 110
     },
@@ -617,9 +617,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Identity",
-        "passed_tests": 110,
+        "passed_tests": 111,
         "skipped_tests": 38,
         "total_tests": 153
     },
@@ -761,9 +761,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "MatMul",
-        "passed_tests": 90,
+        "passed_tests": 91,
         "skipped_tests": 21,
         "total_tests": 116
     },
@@ -841,17 +841,17 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Mod",
-        "passed_tests": 91,
+        "passed_tests": 92,
         "skipped_tests": 16,
         "total_tests": 112
     },
     {
         "domain": "",
-        "failed_tests": 7,
+        "failed_tests": 6,
         "op_type": "Mul",
-        "passed_tests": 223,
+        "passed_tests": 224,
         "skipped_tests": 36,
         "total_tests": 266
     },
@@ -889,9 +889,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Not",
-        "passed_tests": 75,
+        "passed_tests": 76,
         "skipped_tests": 16,
         "total_tests": 96
     },
@@ -1049,9 +1049,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "ReduceMax",
-        "passed_tests": 102,
+        "passed_tests": 103,
         "skipped_tests": 28,
         "total_tests": 135
     },
@@ -1113,9 +1113,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Reshape",
-        "passed_tests": 146,
+        "passed_tests": 147,
         "skipped_tests": 78,
         "total_tests": 229
     },
@@ -1265,9 +1265,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 6,
+        "failed_tests": 5,
         "op_type": "Shape",
-        "passed_tests": 168,
+        "passed_tests": 169,
         "skipped_tests": 81,
         "total_tests": 255
     },
@@ -1329,9 +1329,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Softmax",
-        "passed_tests": 102,
+        "passed_tests": 103,
         "skipped_tests": 16,
         "total_tests": 123
     },
@@ -1385,9 +1385,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Sqrt",
-        "passed_tests": 153,
+        "passed_tests": 154,
         "skipped_tests": 36,
         "total_tests": 194
     },
@@ -1513,9 +1513,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Transpose",
-        "passed_tests": 107,
+        "passed_tests": 108,
         "skipped_tests": 68,
         "total_tests": 180
     },
@@ -1537,9 +1537,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Unsqueeze",
-        "passed_tests": 113,
+        "passed_tests": 114,
         "skipped_tests": 27,
         "total_tests": 145
     },
@@ -1553,9 +1553,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Where",
-        "passed_tests": 108,
+        "passed_tests": 109,
         "skipped_tests": 16,
         "total_tests": 129
     },
