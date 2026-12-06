@@ -324,11 +324,38 @@ jobs:
           name: results-onnxruntime-openvino-stable
           path: results/onnxruntime-openvino/stable/
 
+  burn_onnx_stable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Build docker image
+        run: docker build -t scoreboard/burn-onnx -f runtimes/burn-onnx/stable/Dockerfile .
+
+      - name: Prepare results directory
+        run: mkdir -p ${{ github.workspace }}/results/burn-onnx/stable && chmod 777 ${{ github.workspace }}/results/burn-onnx/stable
+
+      - name: Run docker container
+        run: docker run --name burn-onnx --env-file setup/env.list -v ${{ github.workspace }}/results/burn-onnx/stable:/root/results scoreboard/burn-onnx || true
+
+      - name: Upload results
+        if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: results-burn-onnx-stable
+          path: results/burn-onnx/stable/
+
   collect_and_deploy:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    needs: [onnxruntime_stable, onnxruntime_dev, onnx_tf_stable, onnx_tf_dev, jaxonnxruntime_stable, jaxonnxruntime_dev, emx_onnx_cgen_stable, tract_stable, onnx_reference_stable, opencv_stable, tvm_stable, onnxruntime_openvino_stable]
+    needs: [onnxruntime_stable, onnxruntime_dev, onnx_tf_stable, onnx_tf_dev, jaxonnxruntime_stable, jaxonnxruntime_dev, emx_onnx_cgen_stable, tract_stable, onnx_reference_stable, opencv_stable, tvm_stable, onnxruntime_openvino_stable, burn_onnx_stable]
     # Run even if some backend jobs failed, so the scoreboard is still deployed
     # with the results that did succeed (missing artifacts are skipped below).
     if: ${{ always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
@@ -444,6 +471,13 @@ jobs:
         with:
           name: results-onnxruntime-openvino-stable
           path: results/onnxruntime-openvino/stable/
+
+      - name: Download burn-onnx stable results
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        continue-on-error: true
+        with:
+          name: results-burn-onnx-stable
+          path: results/burn-onnx/stable/
 
       - name: Merge trend history
         run: python3 /tmp/scoreboard-merge/merge_trends.py --config /tmp/scoreboard-merge/config.json --base-ref HEAD

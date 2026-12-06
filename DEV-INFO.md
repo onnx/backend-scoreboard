@@ -80,6 +80,9 @@ Use these commands from the main directory of this repository to build Docker im
 * ONNX Reference <br/>
 `docker build -t scoreboard/onnx-reference -f runtimes/onnx-reference/stable/Dockerfile .`
 
+* burn-onnx <br/>
+`docker build -t scoreboard/burn-onnx -f runtimes/burn-onnx/stable/Dockerfile .`
+
 ### Development versions (built from source)
 
 * ONNX-Runtime: <br/>
@@ -126,6 +129,9 @@ store results in the directory specified as `results_dir` in `config.json`.
 
 * ONNX Reference <br/>
 `docker run --name onnx-reference --env-file setup/env.list -v ~/backend-scoreboard/results/onnx-reference/stable:/root/results scoreboard/onnx-reference`
+
+* burn-onnx <br/>
+`docker run --name burn-onnx --env-file setup/env.list -v ~/backend-scoreboard/results/burn-onnx/stable:/root/results scoreboard/burn-onnx`
 
 ### Development (build from source)
 
