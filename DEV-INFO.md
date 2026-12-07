@@ -80,9 +80,6 @@ Use these commands from the main directory of this repository to build Docker im
 * ONNX Reference <br/>
 `docker build -t scoreboard/onnx-reference -f runtimes/onnx-reference/stable/Dockerfile .`
 
-* burn-onnx <br/>
-`docker build -t scoreboard/burn-onnx -f runtimes/burn-onnx/stable/Dockerfile .`
-
 ### Development versions (built from source)
 
 * ONNX-Runtime: <br/>
@@ -93,6 +90,9 @@ Use these commands from the main directory of this repository to build Docker im
 
 * JaxOnnxRuntime <br/>
 `docker build -t scoreboard/jaxonnxruntime-dev -f runtimes/jaxonnxruntime/development/Dockerfile .`
+
+* burn-onnx: <br/>
+`docker build -t scoreboard/burn-onnx-dev -f runtimes/burn-onnx/development/Dockerfile .`
 
 ###### Proxy settings
 
@@ -130,9 +130,6 @@ store results in the directory specified as `results_dir` in `config.json`.
 * ONNX Reference <br/>
 `docker run --name onnx-reference --env-file setup/env.list -v ~/backend-scoreboard/results/onnx-reference/stable:/root/results scoreboard/onnx-reference`
 
-* burn-onnx <br/>
-`docker run --name burn-onnx --env-file setup/env.list -v ~/backend-scoreboard/results/burn-onnx/stable:/root/results scoreboard/burn-onnx`
-
 ### Development (build from source)
 
 * ONNX-Runtime <br/>
@@ -143,6 +140,11 @@ store results in the directory specified as `results_dir` in `config.json`.
 
 * JaxOnnxRuntime <br/>
 `docker run --name jaxonnxruntime-dev --env-file setup/env.list -v ~/backend-scoreboard/results/jaxonnxruntime/development:/root/results scoreboard/jaxonnxruntime-dev`
+
+* burn-onnx <br/>
+The image runs as a non-root user, so create the results directory and make it writable first.<br/>
+`mkdir -p ~/backend-scoreboard/results/burn-onnx/development && chmod 777 ~/backend-scoreboard/results/burn-onnx/development`<br/>
+`docker run --name burn-onnx-dev --env-file setup/env.list -v ~/backend-scoreboard/results/burn-onnx/development:/root/results scoreboard/burn-onnx-dev`
 
 
 
