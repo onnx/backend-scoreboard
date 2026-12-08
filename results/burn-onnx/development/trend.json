@@ -1,0 +1,15 @@
+[
+    {
+        "date": "12/08/2026 01:17:02",
+        "failed": 31,
+        "passed": 1371,
+        "skipped": 631,
+        "total_ops": 205,
+        "versions": [
+            {
+                "name": "onnx",
+                "version": "1.23.2"
+            }
+        ]
+    }
+]
