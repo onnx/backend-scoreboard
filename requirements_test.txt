@@ -4,7 +4,7 @@ iniconfig==2.3.1
 ml_dtypes==0.6.0
 numpy==2.5.3
 onnx==1.23.2
-packaging==26.3
+packaging==26.4
 pluggy==1.7.0
 protobuf==7.36.2
 Pygments==2.21.0
