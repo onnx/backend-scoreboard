@@ -21,13 +21,13 @@ BitwiseAnd,Passed!
 BitwiseNot,Passed!
 BitwiseOr,Passed!
 BitwiseXor,Passed!
-BlackmanWindow,Failed!
+BlackmanWindow,Passed!
 Cast,Passed!
 CastLike,Passed!
 CausalConvWithState,Failed!
 Ceil,Passed!
 Celu,Passed!
-CenterCropPad,Failed!
+CenterCropPad,Passed!
 Clip,Passed!
 Col2Im,Passed!
 Compress,Passed!
@@ -42,11 +42,11 @@ Cos,Passed!
 Cosh,Passed!
 CumProd,Passed!
 CumSum,Passed!
-DFT,Failed!
+DFT,Passed!
 DeformConv,Passed!
 DepthToSpace,Passed!
 DequantizeLinear,Passed!
-Det,Failed!
+Det,Passed!
 Div,Passed!
 Dropout,Passed!
 DynamicQuantizeLinear,Passed!
@@ -72,8 +72,8 @@ Greater,Passed!
 GreaterOrEqual,Passed!
 GridSample,Passed!
 GroupNormalization,Passed!
-HammingWindow,Failed!
-HannWindow,Failed!
+HammingWindow,Passed!
+HannWindow,Passed!
 HardSigmoid,Passed!
 HardSwish,Passed!
 Hardmax,Passed!
@@ -92,8 +92,8 @@ LessOrEqual,Passed!
 LinearAttention,Failed!
 Log,Passed!
 LogSoftmax,Passed!
-Loop,Failed!
-LpNormalization,Failed!
+Loop,Passed!
+LpNormalization,Passed!
 LpPool,Passed!
 MatMul,Passed!
 MatMulInteger,Passed!
@@ -111,7 +111,7 @@ Mul,Passed!
 Multinomial,Failed!
 Neg,Passed!
 NegativeLogLikelihoodLoss,Failed!
-NonMaxSuppression,Failed!
+NonMaxSuppression,Passed!
 NonZero,Passed!
 Not,Passed!
 OneHot,Passed!
@@ -125,7 +125,7 @@ Pow,Passed!
 QLinearConv,Passed!
 QLinearMatMul,Passed!
 QuantizeLinear,Passed!
-RMSNormalization,Failed!
+RMSNormalization,Passed!
 RNN,Passed!
 RandomNormal,Failed!
 RandomNormalLike,Failed!
@@ -147,11 +147,11 @@ RegexFullMatch,Failed!
 Relu,Passed!
 Reshape,Passed!
 Resize,Passed!
-ReverseSequence,Failed!
+ReverseSequence,Passed!
 RoiAlign,Failed!
 RotaryEmbedding,Failed!
 Round,Passed!
-STFT,Failed!
+STFT,Passed!
 Scan,Passed!
 Scatter,Passed!
 ScatterElements,Passed!
@@ -186,7 +186,7 @@ StringNormalizer,Failed!
 StringSplit,Failed!
 Sub,Passed!
 Sum,Passed!
-SwiGLU,Failed!
+SwiGLU,Passed!
 Swish,Passed!
 Tan,Passed!
 Tanh,Passed!
@@ -202,4 +202,4 @@ Unsqueeze,Passed!
 Upsample,Passed!
 Where,Passed!
 Xor,Passed!
-Summary,156/203 node tests passed
+Summary,169/203 node tests passed
