@@ -263,5 +263,26 @@
                 "version": "1.8.1"
             }
         ]
+    },
+    {
+        "date": "12/16/2026 00:54:56",
+        "failed": 26,
+        "passed": 1326,
+        "skipped": 681,
+        "total_ops": 205,
+        "versions": [
+            {
+                "name": "onnx",
+                "version": "1.23.2"
+            },
+            {
+                "name": "onnxruntime",
+                "version": "1.23.2"
+            },
+            {
+                "name": "onnxruntime-ep-openvino",
+                "version": "1.9.0"
+            }
+        ]
     }
 ]
