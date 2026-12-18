@@ -1851,5 +1851,22 @@
                 "version": "1.23.2"
             }
         ]
+    },
+    {
+        "date": "12/18/2026 00:34:39",
+        "failed": 60,
+        "passed": 1973,
+        "skipped": 0,
+        "total_ops": 205,
+        "versions": [
+            {
+                "name": "emx-onnx-cgen",
+                "version": "1.6.0"
+            },
+            {
+                "name": "onnx",
+                "version": "1.23.2"
+            }
+        ]
     }
 ]

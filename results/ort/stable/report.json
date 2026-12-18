@@ -1,5 +1,5 @@
 {
-    "date": "12/17/2026 00:28:04",
+    "date": "12/18/2026 00:28:31",
     "failed": [
         "OnnxBackendNodeModelTest::test_adagrad_cpu",
         "OnnxBackendNodeModelTest::test_adagrad_multiple_cpu",
