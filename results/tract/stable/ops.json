@@ -97,9 +97,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 5,
+        "failed_tests": 4,
         "op_type": "Attention",
-        "passed_tests": 41,
+        "passed_tests": 42,
         "skipped_tests": 47,
         "total_tests": 93
     },
@@ -481,9 +481,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 3,
+        "failed_tests": 2,
         "op_type": "GRU",
-        "passed_tests": 3,
+        "passed_tests": 4,
         "skipped_tests": 0,
         "total_tests": 6
     },
@@ -673,9 +673,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 1,
+        "failed_tests": 0,
         "op_type": "LSTM",
-        "passed_tests": 4,
+        "passed_tests": 5,
         "skipped_tests": 1,
         "total_tests": 6
     },
@@ -849,9 +849,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 6,
+        "failed_tests": 5,
         "op_type": "Mul",
-        "passed_tests": 224,
+        "passed_tests": 225,
         "skipped_tests": 36,
         "total_tests": 266
     },
@@ -985,9 +985,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 1,
+        "failed_tests": 0,
         "op_type": "RNN",
-        "passed_tests": 5,
+        "passed_tests": 6,
         "skipped_tests": 0,
         "total_tests": 6
     },
@@ -1121,10 +1121,10 @@
     },
     {
         "domain": "",
-        "failed_tests": 0,
+        "failed_tests": 2,
         "op_type": "Resize",
-        "passed_tests": 0,
-        "skipped_tests": 39,
+        "passed_tests": 17,
+        "skipped_tests": 20,
         "total_tests": 39
     },
     {
@@ -1449,9 +1449,9 @@
     },
     {
         "domain": "",
-        "failed_tests": 1,
+        "failed_tests": 0,
         "op_type": "Swish",
-        "passed_tests": 3,
+        "passed_tests": 4,
         "skipped_tests": 0,
         "total_tests": 4
     },

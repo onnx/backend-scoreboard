@@ -1355,5 +1355,22 @@
                 "version": "1.32.0"
             }
         ]
+    },
+    {
+        "date": "12/19/2026 00:26:57",
+        "failed": 607,
+        "passed": 1653,
+        "skipped": 0,
+        "total_ops": 214,
+        "versions": [
+            {
+                "name": "onnx",
+                "version": "1.24.0"
+            },
+            {
+                "name": "onnxruntime",
+                "version": "1.32.0"
+            }
+        ]
     }
 ]

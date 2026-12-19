@@ -146,7 +146,7 @@ ReduceSumSquare,Passed!
 RegexFullMatch,Failed!
 Relu,Passed!
 Reshape,Passed!
-Resize,Failed!
+Resize,Passed!
 ReverseSequence,Failed!
 RoiAlign,Failed!
 RotaryEmbedding,Passed!
@@ -202,4 +202,4 @@ Unsqueeze,Passed!
 Upsample,Failed!
 Where,Passed!
 Xor,Passed!
-Summary,147/203 node tests passed
+Summary,148/203 node tests passed

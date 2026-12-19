@@ -46,6 +46,7 @@ DFT,Passed!
 DeformConv,Passed!
 DepthToSpace,Passed!
 DequantizeLinear,Passed!
+DequantizePacked,Passed!
 Det,Passed!
 Div,Passed!
 Dropout,Passed!
@@ -56,6 +57,7 @@ Equal,Passed!
 Erf,Passed!
 Exp,Passed!
 Expand,Passed!
+Expm1,Passed!
 EyeLike,Passed!
 Flatten,Passed!
 Floor,Passed!
@@ -63,15 +65,17 @@ GRU,Passed!
 Gather,Passed!
 GatherElements,Passed!
 GatherND,Passed!
+GeGLU,Passed!
 Gelu,Passed!
 Gemm,Passed!
 GlobalAveragePool,Passed!
-GlobalLpPool,Failed!
+GlobalLpPool,Passed!
 GlobalMaxPool,Passed!
 Greater,Passed!
 GreaterOrEqual,Passed!
 GridSample,Passed!
 GroupNormalization,Passed!
+GroupedMatMul,Passed!
 HammingWindow,Passed!
 HannWindow,Passed!
 HardSigmoid,Passed!
@@ -91,6 +95,8 @@ Less,Passed!
 LessOrEqual,Passed!
 LinearAttention,Passed!
 Log,Passed!
+Log1p,Passed!
+LogCumSumExp,Passed!
 LogSoftmax,Passed!
 Loop,Passed!
 LpNormalization,Passed!
@@ -120,6 +126,7 @@ OptionalGetElement,Passed!
 OptionalHasElement,Passed!
 Or,Passed!
 PRelu,Passed!
+Pack,Passed!
 Pad,Passed!
 Pow,Passed!
 QLinearConv,Passed!
@@ -198,8 +205,9 @@ TopK,Passed!
 Transpose,Passed!
 Trilu,Passed!
 Unique,Passed!
+Unpack,Passed!
 Unsqueeze,Passed!
 Upsample,Passed!
 Where,Passed!
 Xor,Passed!
-Summary,200/203 node tests passed
+Summary,209/211 node tests passed

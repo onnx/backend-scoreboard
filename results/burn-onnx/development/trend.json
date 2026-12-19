@@ -37,5 +37,18 @@
                 "version": "1.23.2"
             }
         ]
+    },
+    {
+        "date": "12/19/2026 01:29:27",
+        "failed": 59,
+        "passed": 1483,
+        "skipped": 718,
+        "total_ops": 214,
+        "versions": [
+            {
+                "name": "onnx",
+                "version": "1.24.0"
+            }
+        ]
     }
 ]
