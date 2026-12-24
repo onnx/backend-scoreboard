@@ -1,5 +1,5 @@
 {
-    "date": "12/23/2026 00:30:06",
+    "date": "12/24/2026 00:30:03",
     "failed": [
         "OnnxBackendNodeModelTest::test_acos_cpu",
         "OnnxBackendNodeModelTest::test_acos_example_cpu",
