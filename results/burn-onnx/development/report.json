@@ -1,5 +1,5 @@
 {
-    "date": "12/24/2026 01:32:52",
+    "date": "12/25/2026 01:23:17",
     "failed": [
         "OnnxBackendNodeModelTest::test_attention_4d_causal_fp16_expanded_cpu",
         "OnnxBackendNodeModelTest::test_attention_4d_fp16_expanded_cpu",
@@ -1536,7 +1536,6 @@
         "OnnxBackendRealModelTest::test_resnet50_cpu",
         "OnnxBackendRealModelTest::test_shufflenet_cpu",
         "OnnxBackendRealModelTest::test_squeezenet_cpu",
-        "OnnxBackendRealModelTest::test_vgg19_cpu",
         "OnnxBackendRealModelTest::test_zfnet512_cpu",
         "OnnxBackendSimpleModelTest::test_expand_shape_model1_cpu",
         "OnnxBackendSimpleModelTest::test_expand_shape_model2_cpu",
@@ -2250,6 +2249,7 @@
         "OnnxBackendNodeModelTest::test_unpack_ternary_cpu",
         "OnnxBackendNodeModelTest::test_unpack_uint32_axis_cpu",
         "OnnxBackendNodeModelTest::test_wrap_pad_cpu",
+        "OnnxBackendRealModelTest::test_vgg19_cpu",
         "OnnxBackendSimpleModelTest::test_gradient_of_add_and_mul_cpu",
         "OnnxBackendSimpleModelTest::test_gradient_of_add_cpu",
         "OnnxBackendSimpleModelTest::test_sequence_model1_cpu",
