@@ -1,7 +1,9 @@
-FROM ubuntu:22.04
+FROM ubuntu:24.04
 
 # Disable interactive installation mode
 ENV DEBIAN_FRONTEND=noninteractive
+# Ubuntu 24.04 marks the system Python as externally managed (PEP 668)
+ENV PIP_BREAK_SYSTEM_PACKAGES=1
 
 # Install Python and locale dependencies
 RUN apt-get update && apt-get install -y \
@@ -10,8 +12,7 @@ RUN apt-get update && apt-get install -y \
     python3-pip \
     locales \
     dos2unix && \
-    apt-get clean autoclean && apt-get autoremove -y && \
-    pip3 install --upgrade pip setuptools wheel
+    apt-get clean autoclean && apt-get autoremove -y
 
 # Create working directory
 RUN useradd -m onnx
