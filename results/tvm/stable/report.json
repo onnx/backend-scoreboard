@@ -1,5 +1,5 @@
 {
-    "date": "12/28/2026 00:46:58",
+    "date": "12/29/2026 00:53:37",
     "failed": [
         "OnnxBackendNodeModelTest::test_batchnorm_epsilon_training_mode_cpu",
         "OnnxBackendNodeModelTest::test_batchnorm_example_training_mode_cpu",
